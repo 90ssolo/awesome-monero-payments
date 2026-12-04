@@ -360,6 +360,7 @@ or hosted processor (NOWPayments)"]
 - **[Monero Public RPC Nodes](https://github.com/90ssolo/monero-rpc-nodes):** Checked Mainnet, Stagenet and Tor remote nodes with a script to test consensus and fee estimates.
 - **[Official Monero URI Specification](https://github.com/monero-project/monero/blob/master/docs/URI_SCHEME.md):** How `monero:` payment links and QR codes are formatted.
 - **[Accepting Monero as a Business](https://monkstash.com/accept-monero-payments):** Walkthrough of payment links, browser tills and self-hosted shop checkout.
+- **[XMRList](https://xmrlist.com/):** Hand-reviewed directory of businesses that accept Monero, where a shop can be listed once it takes XMR so customers can find it.
 
 ---
 
